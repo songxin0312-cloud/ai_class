@@ -1,0 +1,10 @@
+web/node_modules
+web/dist
+01-data/
+02-rf/
+.idea/
+__pycache__/
+*.pyc
+web/dist/
+*.pkl
+*.bin
